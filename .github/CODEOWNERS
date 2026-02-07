@@ -1,0 +1,12 @@
+﻿# Database Team owns everything
+*                                @tharper1977-poc-er/database-team
+
+# BE teams review tables they use
+/Database/Tables/Users/**        @tharper1977-poc-er/database-team @tharper1977-poc-er/be-user-team
+/Database/Tables/Restaurants/**  @tharper1977-poc-er/database-team @tharper1977-poc-er/be-reservation-team
+/Database/Tables/Reservations/** @tharper1977-poc-er/database-team @tharper1977-poc-er/be-reservation-team
+
+# BE teams review stored procedures they call
+/Database/StoredProcedures/Users/**        @tharper1977-poc-er/database-team @tharper1977-poc-er/be-user-team
+/Database/StoredProcedures/Restaurants/**  @tharper1977-poc-er/database-team @tharper1977-poc-er/be-reservation-team
+/Database/StoredProcedures/Reservations/** @tharper1977-poc-er/database-team @tharper1977-poc-er/be-reservation-team
